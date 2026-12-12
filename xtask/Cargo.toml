@@ -43,7 +43,7 @@ webpkit-lossless-conformance = { path = "../crates/webpkit-lossless-conformance"
 webpkit-samples = { path = "../crates/webpkit-samples" }
 
 [dev-dependencies]
-yaml-rust2 = { version = "=0.13.0", default-features = false }
+yaml-rust2 = { version = "=0.13.2", default-features = false }
 
 [lints]
 workspace = true
